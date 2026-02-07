@@ -12,7 +12,9 @@
 ---
 
 ### 🏗️ Core Concepts
-- [[4-Layer-Architecture]]
+- [[Universal-Architecture]]
+- [[MCP-Integration]]
+- [[Universal-Skills]]
 - [[Knowledge-Graph-Guide]]
 - [[Pattern-Learning-Explained]]
 - [[Multi-Profile-Workflows]]
@@ -20,9 +22,10 @@
 ---
 
 ### 📖 Reference
-- [[CLI-Command-Reference]]
+- [[CLI-Cheatsheet]]
 - [[Python-API]]
 - [[Configuration]]
+- [CHANGELOG](https://github.com/varun369/SuperLocalMemoryV2/blob/main/CHANGELOG.md)
 
 ---
 
@@ -34,10 +37,9 @@
 
 ### 👥 Community
 - [[FAQ]]
-- [[Troubleshooting]]
-- [[Contributing]]
 - [[Roadmap]]
-- [[Changelog]]
+- [Troubleshooting](https://github.com/varun369/SuperLocalMemoryV2/blob/main/docs/MCP-TROUBLESHOOTING.md)
+- [Contributing](https://github.com/varun369/SuperLocalMemoryV2/blob/main/CONTRIBUTING.md)
 
 ---
 
