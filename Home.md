@@ -47,7 +47,7 @@ SuperLocalMemory V2 is an **intelligent ai memory system** that makes AI assista
 ### Core Concepts
 | Guide | Description |
 |-------|-------------|
-| [[Universal-Architecture]] | 7-layer universal architecture with MCP integration |
+| [[Universal-Architecture]] | 10-layer universal architecture with MCP + A2A integration |
 | [[MCP-Integration]] | Model Context Protocol support for 16+ IDEs |
 | [[Universal-Skills]] | 6 agent skills and slash-commands system |
 | [[Knowledge-Graph-Guide]] | Auto-discovery of relationships |
@@ -112,6 +112,7 @@ superlocalmemoryv2:recall "auth bug"
 | **IDE Support** | Limited | 1-2 | None | **✅ 16+ IDEs** |
 | **Universal Architecture** | ❌ | ❌ | ❌ | **✅ MCP + Skills + CLI** |
 | **MCP Integration** | ❌ | ❌ | ❌ | **✅ Native** |
+| **A2A Protocol** | ❌ | ❌ | ❌ | **🔜 v2.5.0** |
 | **Pattern Learning** | ❌ | ❌ | Partial | **✅ Full** |
 | **Knowledge Graphs** | ✅ | ✅ | ❌ | **✅ Leiden Clustering** |
 | **Zero Setup** | ❌ | ❌ | ❌ | **✅ 5-min install** |
