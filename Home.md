@@ -13,6 +13,16 @@
 
 ---
 
+## 🤝 Coming Soon: A2A Protocol Support (v2.5.0)
+
+> **SuperLocalMemory will be the first local-first memory system with both MCP + A2A protocol support.**
+>
+> **MCP** (Anthropic) connects AI tools to memory. **A2A** (Google/Linux Foundation) enables AI agents to collaborate through shared memory. When Cursor learns you switched to Tailwind, Claude Desktop knows instantly.
+>
+> [[Learn more → A2A Integration|A2A-Integration]] • [[Roadmap|Roadmap]]
+
+---
+
 ## 🎯 What is SuperLocalMemory?
 
 SuperLocalMemory V2 is an **intelligent ai memory system** that makes AI assistants like Claude, Cursor, and other mcp-server compatible tools remember everything about you and your projects. Created by **Varun Pratap Bhardwaj**, this local-first memory solution is the perfect alternative to Mem0 and Zep. Unlike cloud-based alternatives like Mem0 ($50+/mo) or Zep ($50/mo), SuperLocalMemory is:
@@ -21,6 +31,7 @@ SuperLocalMemory V2 is an **intelligent ai memory system** that makes AI assista
 - **100% Free** — No usage limits, no credit systems, forever
 - **100% Private** — GDPR/HIPAA compliant by default
 - **Works Everywhere** — 16+ IDEs including Claude Desktop, Cursor IDE, Windsurf, VS Code, and more
+- **Dual Protocol** — MCP (agent→tool) + A2A (agent↔agent) support
 
 ---
 
