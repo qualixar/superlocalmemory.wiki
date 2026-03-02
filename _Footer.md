@@ -6,5 +6,5 @@
   <a href="https://buymeacoffee.com/varunpratah">Support</a> •
   <a href="https://github.com/varun369">@varun369</a><br/>
   <em>100% local. 100% private. 100% free.</em><br/>
-  <strong>Created by <a href="https://github.com/varun369">Varun Pratap Bhardwaj</a></strong>
+  <strong>A Qualixar Product · Created by <a href="https://github.com/varun369">Varun Pratap Bhardwaj</a></strong>
 </p>

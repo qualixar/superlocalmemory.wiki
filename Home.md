@@ -226,11 +226,11 @@ SuperLocalMemory implements cutting-edge 2026 research:
 
 ## 👨‍💻 Creator
 
-**Created by Varun Pratap Bhardwaj** — Solution Architect & Original Creator
+**Created by Varun Pratap Bhardwaj** — Founder, Qualixar · Solution Architect
 
 [![GitHub](https://img.shields.io/badge/GitHub-@varun369-181717?style=flat-square&logo=github)](https://github.com/varun369)
 
-Building open-source tools that make AI assistants actually useful for developers. SuperLocalMemory v2.3.0 brings universal integration to 17+ IDEs while maintaining 100% local-first privacy.
+SuperLocalMemory is part of **Qualixar** — the complete agent development platform. Building open-source tools for reliable AI agents: memory, testing, contracts, and security.
 
 ---
 
@@ -247,7 +247,7 @@ If SuperLocalMemory saves you time:
 
 <p align="center">
   <strong>100% local. 100% private. 100% yours.</strong><br/>
-  <em>Created by Varun Pratap Bhardwaj</em>
+  <em>A Qualixar Product · Created by Varun Pratap Bhardwaj</em>
 </p>
 
 ---

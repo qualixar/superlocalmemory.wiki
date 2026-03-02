@@ -64,4 +64,5 @@
 
 ---
 
+**A Qualixar Product**
 **Created by [Varun Pratap Bhardwaj](https://github.com/varun369)**
