@@ -27,7 +27,11 @@
 
 ---
 
-### 🆕 v2.8 Features
+### 🆕 V3 Mathematical Engine
+- [[V3-Mathematical-Foundations]]
+- [[V3-Architecture]]
+
+### 📦 v2.8 Features
 - [[Memory-Lifecycle]]
 - [[Behavioral-Learning]]
 - [[Enterprise-Compliance]]
@@ -58,11 +62,11 @@
 ---
 
 ### 🔗 Links
-- [GitHub Repo](https://github.com/varun369/SuperLocalMemoryV2)
-- [Report Issue](https://github.com/varun369/SuperLocalMemoryV2/issues)
-- [Discussions](https://github.com/varun369/SuperLocalMemoryV2/discussions)
+- [GitHub Repo](https://github.com/qualixar/superlocalmemory)
+- [Report Issue](https://github.com/qualixar/superlocalmemory/issues)
+- [Discussions](https://github.com/qualixar/superlocalmemory/discussions)
 
 ---
 
-**A Qualixar Product**
-**Created by [Varun Pratap Bhardwaj](https://github.com/varun369)**
+**A [Qualixar](https://qualixar.com) Product**
+**Created by [Varun Pratap Bhardwaj](https://varunpratap.com)**
