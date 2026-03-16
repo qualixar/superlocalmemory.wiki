@@ -137,16 +137,15 @@ superlocalmemory/
 
 ## Benchmarks
 
-Tested on the LoCoMo benchmark — 10,407 questions across 10 long conversations, evaluated using 111 Azure containers:
+Evaluated on the LoCoMo conversational memory benchmark:
 
-| System | Score | LLM Required |
-|:-------|:-----:|:---:|
-| EverMemOS | 92.32% | Yes |
-| MemMachine | 91.23% | Yes |
-| Hindsight | 89.61% | Yes |
-| **SLM Mode C** | **~78%** | Yes |
-| **SLM Mode A** | **62.3%** | **No** |
-| Mem0 ($24.5M funded) | 64.20% | Yes |
+| Configuration | Single-hop | Multi-hop | Temporal | Open-domain | Aggregate |
+|:-------|:--:|:--:|:--:|:--:|:--:|
+| **Mode A Raw (Zero-LLM)** | 57.5% | 43.0% | 63.0% | 72.0% | **60.4%** |
+| **Mode A Retrieval** | 72.0% | 70.3% | 80.0% | 85.0% | **74.8%** |
+| **Mode C (Cloud)** | 64.0% | 100% | — | 86.0% | **87.7%** |
+
+Mathematical layers contribute +12.7pp average improvement over the engineering baseline across six conversations.
 
 Full methodology and results in the [V3 paper](https://zenodo.org/records/19038659).
 

@@ -15,7 +15,7 @@ SuperLocalMemory V3 introduces three mathematical pillars — each a **world fir
 - Retrieval improves as the system learns — variance shrinks with repeated access (graduated ramp)
 - After 10 accesses, the system transitions from cosine similarity to full Fisher-Rao distance
 
-**Benchmark impact:** +25 percentage points on LoCoMo when Fisher-Rao is enabled vs disabled.
+**Benchmark impact:** +10.8 percentage points when Fisher-Rao is removed in ablation. Across six conversations, the three mathematical layers collectively contribute +12.7pp average improvement over the engineering baseline.
 
 **Code:** [`superlocalmemory/math/fisher.py`](../blob/main/superlocalmemory/math/fisher.py)
 
@@ -27,8 +27,8 @@ SuperLocalMemory V3 introduces three mathematical pillars — each a **world fir
 
 **Our solution:** We model the knowledge graph as a cellular sheaf — an algebraic structure from topology. Each edge carries a restriction map that relates adjacent memories. Computing the first cohomology group H¹(G,F) reveals global inconsistencies:
 
-- **H¹ = 0** → All memories are globally consistent
-- **H¹ ≠ 0** → Contradictions exist, even if every local pair looks fine
+- **H¹ = 0** — All memories are globally consistent
+- **H¹ ≠ 0** — Contradictions exist, even if every local pair looks fine
 
 This catches contradictions that no pairwise method can detect.
 
@@ -65,17 +65,24 @@ This catches contradictions that no pairwise method can detect.
 
 ## Ablation Results
 
-Every layer was tested independently on the LoCoMo benchmark (10,407 questions across 111 Azure containers):
+Each row disables one component of the full system. Delta denotes the change in accuracy relative to the full system.
 
-| Configuration | MICRO | Multi-hop | Open-domain |
-|:-------------|:-----:|:---------:|:-----------:|
-| **Full (all layers ON)** | **62.3%** | **50%** | **78%** |
-| All math layers OFF | 59.3% | 38% | 70% |
-| Entity channel OFF | 56.8% | 38% | 73% |
-| BM25 channel OFF | 53.2% | 23% | 71% |
-| Cross-encoder OFF | 31.8% | 17% | — |
+| Configuration | LoCoMo (%) | Delta (pp) |
+|:-------------|:-----:|:------:|
+| **Full system** | **60.4** | — |
+| − Fisher metric | 49.6 | −10.8 |
+| − Sheaf consistency | 58.7 | −1.7 |
+| − All math layers | 52.8 | −7.6 |
+| − BM25 channel | 53.9 | −6.5 |
+| − Entity graph | 59.4 | −1.0 |
+| − Temporal channel | 60.2 | −0.2 |
+| − Cross-encoder | 29.7 | −30.7 |
 
-**Key finding:** Mathematical layers contribute +12 percentage points on multi-hop queries. The cross-encoder contributes the most to overall accuracy (+30pp).
+**Key findings:**
+- Cross-encoder reranking is the single largest contributor (−30.7pp when removed)
+- Fisher metric removal causes −10.8pp — the largest single mathematical layer effect
+- All three mathematical layers contribute −7.6pp in aggregate on this conversation
+- Across six conversations, mathematical layers average +12.7pp improvement over the engineering baseline, reaching +19.9pp on the most challenging dialogues
 
 ---
 
