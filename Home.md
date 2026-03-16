@@ -21,6 +21,21 @@ That's it. Your AI now remembers you.
 | **B: Smart Local** | Local LLM via Ollama for answer synthesis. Still fully private. | No |
 | **C: Full Power** | Cloud LLM for maximum accuracy (87.7% on LoCoMo benchmark). | Yes |
 
+## Dashboard
+
+<details open>
+<summary><strong>V3 Dashboard Screenshots</strong></summary>
+
+![Dashboard](https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/01-dashboard-main.png)
+
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/02-knowledge-graph.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/03-math-health.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/05-trust-dashboard.png" width="200"/></td>
+</tr></table>
+
+</details>
+
 ## Key Features
 
 - **Works in 17+ IDEs** — Claude Code, Cursor, VS Code, Windsurf, Gemini CLI, JetBrains, and more
