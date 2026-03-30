@@ -4,6 +4,9 @@
 
 SuperLocalMemory gives AI assistants persistent memory across sessions. Install once, and your AI remembers your projects, preferences, decisions, and debugging history — forever.
 
+### V3.2: Associative Memory — The Living Brain
+SLM now **forms connections between memories**, surfaces them automatically, detects contradictions, and consolidates knowledge during idle time. Four new capabilities: multi-signal auto-invoke, SYNAPSE spreading activation (5th retrieval channel), bi-temporal contradiction detection, and sleep-time consolidation with Core Memory blocks. Zero breaking changes — every feature is opt-in. [Read more →](V3.2-Overview)
+
 ### V3.1: Active Memory — Memory That Learns
 SLM now **learns from your usage patterns** and gets smarter over time — at zero token cost. Every recall generates learning signals. After 20+ signals, the system starts optimizing retrieval for YOUR specific patterns. After 200+, a full ML model trains on your data. No other memory system learns without spending LLM tokens. [Read more →](Active-Memory)
 
@@ -51,6 +54,16 @@ That's it. Your AI now remembers you.
 - **85% open-domain** — highest of any system evaluated, including cloud-powered ones
 - **1400+ tests** — production-grade reliability
 - **Multi-profile** — isolated memory contexts for work, personal, clients
+
+## V3.2 Features
+
+| Page | What You'll Learn |
+|------|-------------------|
+| [V3.2 Overview](V3.2-Overview) | All v3.2 features, feature matrix by mode, migration guide |
+| [Auto-Invoke](Auto-Invoke) | Multi-signal scoring, FOK gating, ACT-R mode, contextual descriptions |
+| [Association Graph](Association-Graph) | SYNAPSE spreading activation, auto-linking, Hebbian strengthening |
+| [Temporal Intelligence](Temporal-Intelligence) | Bi-temporal validity, contradiction detection, historical queries |
+| [Consolidation](Consolidation) | Core Memory blocks, 6-step consolidation cycle, triggers |
 
 ## Documentation
 
