@@ -1,11 +1,14 @@
-# SuperLocalMemory V3
+# SuperLocalMemory V3.3
 
 **The first local-only AI memory to break 74% retrieval on LoCoMo.** No cloud. No APIs. No data leaves your machine.
 
 SuperLocalMemory gives AI assistants persistent memory across sessions. Install once, and your AI remembers your projects, preferences, decisions, and debugging history — forever.
 
+### V3.3: The Living Brain Evolves ✨ NEW
+Memories now **strengthen when used, fade when neglected, compress when idle, and consolidate into reusable patterns** — all automatically, all locally. 100x RAM reduction, 6th retrieval channel, auto-learned soft prompts. 2348 tests, fully backward compatible. [Read more →](V3.3-Overview)
+
 ### V3.2: Associative Memory — The Living Brain
-SLM now **forms connections between memories**, surfaces them automatically, detects contradictions, and consolidates knowledge during idle time. Four new capabilities: multi-signal auto-invoke, SYNAPSE spreading activation (5th retrieval channel), bi-temporal contradiction detection, and sleep-time consolidation with Core Memory blocks. Zero breaking changes — every feature is opt-in. [Read more →](V3.2-Overview)
+100x faster recall, automatic memory surfacing, associative retrieval (5th channel), temporal intelligence, sleep-time consolidation. [Read more →](V3.2-Overview)
 
 ### V3.1: Active Memory — Memory That Learns
 SLM now **learns from your usage patterns** and gets smarter over time — at zero token cost. Every recall generates learning signals. After 20+ signals, the system starts optimizing retrieval for YOUR specific patterns. After 200+, a full ML model trains on your data. No other memory system learns without spending LLM tokens. [Read more →](Active-Memory)
