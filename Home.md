@@ -1,11 +1,19 @@
 # SuperLocalMemory V3.3
 
-**The first local-only AI memory to break 74% retrieval on LoCoMo.** No cloud. No APIs. No data leaves your machine.
+**The first local-only AI memory to break 74% retrieval on LoCoMo.** No cloud. No APIs. No data leaves your machine. **Backed by 3 peer-reviewed research papers.**
 
 SuperLocalMemory gives AI assistants persistent memory across sessions. Install once, and your AI remembers your projects, preferences, decisions, and debugging history — forever.
 
-### V3.3: The Living Brain Evolves ✨ NEW
-Memories now **strengthen when used, fade when neglected, compress when idle, and consolidate into reusable patterns** — all automatically, all locally. 100x RAM reduction, 6th retrieval channel, auto-learned soft prompts. 2348 tests, fully backward compatible. [Read more →](V3.3-Overview)
+### Research Papers
+
+| Paper | Title | Link |
+|:------|:------|:-----|
+| **Paper 3** (2026) | The Living Brain — Forgetting, Quantization, 7-Channel Retrieval | [Zenodo:10.5281/zenodo.19435120](https://zenodo.org/records/19435120) |
+| **Paper 2** (2026) | Information-Geometric Foundations for Zero-LLM Agent Memory | [arXiv:2603.14588](https://arxiv.org/abs/2603.14588) |
+| **Paper 1** (2026) | Trust & Behavioral Foundations for Multi-Agent Memory | [arXiv:2603.02240](https://arxiv.org/abs/2603.02240) |
+
+### V3.3.26: The Living Brain Evolves ✨ NEW
+Memories now **strengthen when used, fade when neglected, compress when idle, and consolidate into reusable patterns** — all automatically, all locally. Trust-weighted forgetting, FRQAD mixed-precision metric, 7-channel retrieval, 3000+ tests. [Read more →](V3.3-Overview)
 
 ### V3.2: Associative Memory — The Living Brain
 100x faster recall, automatic memory surfacing, associative retrieval (5th channel), temporal intelligence, sleep-time consolidation. [Read more →](V3.2-Overview)
