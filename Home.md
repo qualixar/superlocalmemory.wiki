@@ -8,7 +8,7 @@ SuperLocalMemory gives AI assistants persistent memory across sessions. Install 
 
 | Paper | Title | Link |
 |:------|:------|:-----|
-| **Paper 3** (2026) | The Living Brain — Forgetting, Quantization, 7-Channel Retrieval | [Zenodo:10.5281/zenodo.19435120](https://zenodo.org/records/19435120) |
+| **Paper 3** (2026) | The Living Brain — Forgetting, Quantization, 7-Channel Retrieval | [arXiv:2604.04514](https://arxiv.org/abs/2604.04514) |
 | **Paper 2** (2026) | Information-Geometric Foundations for Zero-LLM Agent Memory | [arXiv:2603.14588](https://arxiv.org/abs/2603.14588) |
 | **Paper 1** (2026) | Trust & Behavioral Foundations for Multi-Agent Memory | [arXiv:2603.02240](https://arxiv.org/abs/2603.02240) |
 
