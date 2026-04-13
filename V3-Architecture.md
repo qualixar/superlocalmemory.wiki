@@ -145,18 +145,19 @@ slm dashboard    # Opens at http://localhost:8765
 ```
 
 <details open>
-<summary><strong>V3 Dashboard</strong></summary>
+<summary><strong>v3.4.4 "Neural Glass" Dashboard</strong></summary>
 
-![Dashboard](https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/01-dashboard-main.png)
-
-<table><tr>
-<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/04-recall-lab.png" width="280"/></td>
-<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/03-math-health.png" width="280"/></td>
-</tr></table>
+<p align="center">
+  <a href="https://github.com/qualixar/superlocalmemory/issues/15">
+    <video src="https://github.com/user-attachments/assets/c3b54a1d-f62a-4ea7-bba7-900435e7b3ab" width="600" autoplay loop muted playsinline>
+      Your browser does not support the video tag. <a href="https://github.com/qualixar/superlocalmemory/issues/15">Watch the demo</a>.
+    </video>
+  </a>
+</p>
 
 </details>
 
-17 tabs: Dashboard, Recall Lab, Knowledge Graph, Memories, Trust, Math Health, Compliance, Learning, IDE Connections, Settings, and more.
+21 tabs: Dashboard, Knowledge Graph, Memories, Recall Lab, Timeline, Clusters, Patterns, Learning, Behavioral, Live Events, Agents, Trust, Lifecycle, Compliance, Math Health, IDEs, Health Monitor, Ingestion, Entity Explorer, Mesh Peers, Settings.
 
 ## Benchmarks
 

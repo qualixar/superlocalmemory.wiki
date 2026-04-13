@@ -42,15 +42,17 @@ That's it. Your AI now remembers you.
 ## Dashboard
 
 <details open>
-<summary><strong>V3 Dashboard Screenshots</strong></summary>
+<summary><strong>Dashboard Demo — v3.4.4 "Neural Glass"</strong></summary>
 
-![Dashboard](https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/01-dashboard-main.png)
+<p align="center">
+  <a href="https://github.com/qualixar/superlocalmemory/issues/15">
+    <video src="https://github.com/user-attachments/assets/c3b54a1d-f62a-4ea7-bba7-900435e7b3ab" width="600" autoplay loop muted playsinline>
+      Your browser does not support the video tag. <a href="https://github.com/qualixar/superlocalmemory/issues/15">Watch the demo</a>.
+    </video>
+  </a>
+</p>
 
-<table><tr>
-<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/02-knowledge-graph.png" width="200"/></td>
-<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/03-math-health.png" width="200"/></td>
-<td><img src="https://raw.githubusercontent.com/qualixar/superlocalmemory/main/docs/screenshots/05-trust-dashboard.png" width="200"/></td>
-</tr></table>
+21-tab sidebar dashboard with light + dark theme. Knowledge Graph, Health Monitor, Entity Explorer, Mesh Peers, Ingestion Status, and more.
 
 </details>
 
