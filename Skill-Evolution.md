@@ -1,7 +1,7 @@
 # Skill Evolution
 
 > Track, analyze, and evolve your AI agent skills automatically.  
-> **New in v3.4.10** — [Website](https://superlocalmemory.com/skill-evolution) | [Dashboard: Skill Evolution tab](http://localhost:8765)
+> **v3.4.10** (tracking) + **v3.4.11** (evolution engine) — [Website](https://superlocalmemory.com/skill-evolution) | [Dashboard](http://localhost:8765)
 
 ---
 
@@ -71,10 +71,11 @@ These are labeled **approximate** everywhere. They inform soft prompt routing bu
 The dedicated **Skill Evolution** tab shows:
 
 - **Overview cards** — Total skill events, unique skills, performance assertions, skill correlations
-- **Skill performance cards** — Per-skill effective score, invocation count, confidence level
+- **Evolution Engine** — Status, backend detection, enable/disable, manual run trigger
+- **Skill Lineage DAG** — Visual graph of skill evolution history (parent → child)
+- **Lineage table** — Click any row to highlight in the DAG
+- **Skill performance cards** — Per-skill effective score, invocation count, confidence
 - **Skill correlations** — Which skills work well together
-- **Compatibility notice** — Current IDE support status
-- **Documentation links** — Website guide + GitHub docs
 
 Access: `http://localhost:8765` → Skill Evolution tab in sidebar.
 
@@ -129,12 +130,38 @@ Reads from `~/.claude/homunculus/projects/*/observations.jsonl` and preserves fu
 
 ## Configuration
 
-Skill tracking is enabled by default when the SLM hook is registered.
+### Skill Tracking (always on)
+
+Skill tracking is enabled by default when the SLM hook is registered. Zero-cost, zero-LLM.
 
 ```bash
 slm status          # Check hook registration
 slm consolidate --cognitive  # Trigger manual consolidation (includes skill mining)
 ```
+
+### Evolution Engine (opt-in)
+
+The Evolution Engine generates improved skill versions using LLM calls. **Off by default.**
+
+```bash
+slm config set evolution.enabled true   # Enable
+slm config set evolution.backend auto   # Auto-detect LLM backend
+slm setup                               # Interactive wizard includes evolution opt-in
+```
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| `evolution.enabled` | `false` | Master switch |
+| `evolution.backend` | `auto` | `auto`, `claude`, `ollama`, `anthropic`, `openai` |
+| `evolution.max_evolutions_per_cycle` | `3` | Budget cap per cycle |
+
+### MCP Tools
+
+| Tool | Description |
+|------|-------------|
+| `evolve_skill` | Manually trigger evolution for a skill |
+| `skill_health` | Get health metrics for skills |
+| `skill_lineage` | Get evolution lineage tree |
 
 ### Thresholds
 
@@ -171,9 +198,8 @@ Each tracked skill becomes a browsable entity of type `skill` in the [Entity Exp
 
 ## Roadmap
 
-- **C2: Arsenal Evolution Engine** — Automatic skill mutation with 3-trigger system, LLM confirmation gate, blind verification
-- **C3: SLM Productization** — New MCP tools (`evolve_skill`, `skill_health`, `skill_lineage`)
-- **IDE Adapters** — Cursor, Windsurf, VS Code Copilot, JetBrains
+- **IDE Adapters** — Cursor, Windsurf, VS Code Copilot, JetBrains skill tracking support
+- **Lineage visualization** — Richer DAG with performance history overlay
 
 ---
 
