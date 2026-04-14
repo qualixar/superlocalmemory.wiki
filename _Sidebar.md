@@ -16,6 +16,7 @@
 * [Auto-Memory](Auto-Memory)
 * [Active Memory (V3.1)](Active-Memory)
 * [Cloud Backup](Cloud-Backup)
+* [Skill Evolution (V3.4.10)](Skill-Evolution)
 
 **Architecture**
 * [Architecture Overview](V3-Architecture)
