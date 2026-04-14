@@ -15,6 +15,7 @@
 * [MCP Tools](MCP-Tools)
 * [Auto-Memory](Auto-Memory)
 * [Active Memory (V3.1)](Active-Memory)
+* [Cloud Backup](Cloud-Backup)
 
 **Architecture**
 * [Architecture Overview](V3-Architecture)
@@ -23,6 +24,11 @@
 **Enterprise**
 * [Compliance](Compliance)
 * [FAQ](FAQ)
+
+**Release Notes**
+* [V3.4.10 Fortress](V3.4.10-Fortress)
+* [V3.3 Overview](V3.3-Overview)
+* [V3.2 Overview](V3.2-Overview)
 
 **V2 Documentation**
 * [V2 Archive](v2-archive/)
