@@ -12,7 +12,7 @@ SuperLocalMemory is an **intelligent local memory system** for AI assistants. It
 
 ### Is it really free?
 
-**Yes, 100% free.** AGPL v3. No usage limits. No credit systems. No "free tier" restrictions. Use it commercially if you want.
+**Yes, 100% free.** Elastic License 2.0. No usage limits. No credit systems. No "free tier" restrictions. Use it commercially if you want.
 
 ### Does it only work with Claude?
 
@@ -417,7 +417,7 @@ pip install scikit-learn
 
 ### How can I contribute?
 
-See [Contributing](https://github.com/varun369/SuperLocalMemoryV2/blob/main/CONTRIBUTING.md) for guidelines. Areas we need help:
+See [Contributing](https://github.com/qualixar/superlocalmemory/blob/main/CONTRIBUTING.md) for guidelines. Areas we need help:
 - Performance optimizations
 - Graph visualization UI
 - Additional pattern categories
@@ -433,15 +433,15 @@ Yes! See [[Roadmap]] for upcoming features.
 
 ### Where do I report bugs?
 
-[GitHub Issues](https://github.com/varun369/SuperLocalMemoryV2/issues)
+[GitHub Issues](https://github.com/qualixar/superlocalmemory/issues)
 
 ### Where can I ask questions?
 
-[GitHub Discussions](https://github.com/varun369/SuperLocalMemoryV2/discussions)
+[GitHub Discussions](https://github.com/qualixar/superlocalmemory/discussions)
 
 ### How can I support the project?
 
-- ⭐ [Star on GitHub](https://github.com/varun369/SuperLocalMemoryV2)
+- ⭐ [Star on GitHub](https://github.com/qualixar/superlocalmemory)
 - ☕ [Buy Me a Coffee](https://buymeacoffee.com/varunpratah)
 - 💸 [PayPal](https://paypal.me/varunpratapbhardwaj)
 - 💖 [GitHub Sponsors](https://github.com/sponsors/varun369)
@@ -457,7 +457,7 @@ Yes! See [[Roadmap]] for upcoming features.
 SuperLocalMemory is built as an open-source alternative to expensive cloud-based memory services like Mem0 and Zep.
 
 - **GitHub:** [github.com/varun369](https://github.com/varun369)
-- **License:** AGPL v3
+- **License:** Elastic License 2.0
 - **Support:** [Buy me a coffee](https://buymeacoffee.com/varunpratah)
 
 ---

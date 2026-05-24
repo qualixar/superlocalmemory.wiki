@@ -99,4 +99,4 @@ The dashboard exposes 25+ REST endpoints covering: memory CRUD, search, graph da
 
 ---
 
-*SuperLocalMemory v2.5 — Created by Varun Pratap Bhardwaj. GNU Affero General Public License v3.0.*
+*SuperLocalMemory v2.5 — Created by Varun Pratap Bhardwaj. Elastic License 2.0.*
