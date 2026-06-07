@@ -24,5 +24,8 @@
 * [Compliance](Compliance)
 * [FAQ](FAQ)
 
+**Release Notes**
+* [V3.6 Overview](V3.6-Overview)
+
 **V2 Documentation**
 * [V2 Archive](v2-archive/)
