@@ -1,7 +1,7 @@
 # SuperLocalMemory V3.6
 
 > **Save up to 90% on every LLM API call. Cache. Compress. Remember.**
-> *The only local-first memory system that SKIPS repeat calls (100% saved), SHRINKS prompts 60-95%, and REMEMBERS everything — locally, for free.*
+> *The only local-first memory system that SKIPS repeat calls (100% saved on a hit), COMPRESSES prose losslessly by default (opt-in LLMLingua-2 ~40–68% on prose), and REMEMBERS everything — locally, for free.*
 
 SuperLocalMemory gives AI assistants persistent memory across sessions. **v3.6 "Optimize"** adds Cache + Compress + Align — a local-first LLM cost-reduction layer alongside SLM's existing memory engine. One install. One daemon. One UI.
 
