@@ -13,6 +13,7 @@
 **Reference**
 * [CLI Commands](CLI-Reference)
 * [MCP Tools](MCP-Tools)
+* [Shared Memory (v3.6.15)](Shared-Memory)
 * [Auto-Memory](Auto-Memory)
 * [Active Memory (V3.1)](Active-Memory)
 
