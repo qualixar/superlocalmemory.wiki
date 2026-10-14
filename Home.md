@@ -8,6 +8,12 @@
 
 This wiki is written to be read like a book, front to back or by chapter. It covers the whole product, not just the latest release.
 
+## Watch the full demo
+
+[![Watch the full SuperLocalMemory demo: AI agent memory shared by Claude Code, Codex, ChatGPT and Grok Bot](https://img.youtube.com/vi/9Y0wAT07KTc/maxresdefault.jpg)](https://www.youtube.com/watch?v=9Y0wAT07KTc)
+
+*The full eight-minute demo: one memory shared by your coding agents and bots, every dashboard tab. Chapters let you jump to any part.*
+
 ## What SLM is
 
 AI assistants forget everything between sessions, and the memory tools that fix this usually send your data to a service you do not control. SLM keeps the memory in SQLite on your own computer and puts a governed engine in front of it. Agents in Claude Code, Codex, Cursor and other tools talk to that engine through MCP, the CLI or HTTP, and a dashboard shows what it knows and why.
