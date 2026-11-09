@@ -4,13 +4,6 @@ The dashboard is a local web page served by the SLM daemon. Run `slm dashboard` 
 
 A few things hold across the whole dashboard. A profile selector sits at the bottom of the sidebar and switches the memory namespace every pane reads from ([Profiles](Profiles)). Changes that need a daemon restart say so next to the control. And some features have no pane at all: restore points are CLI and API only, reviewing a proposed correction is `slm review-correction` or the MCP tool, and the active MCP profile can be seen but not changed from the dashboard.
 
-
-## Watch the tour on video
-
-[![Watch the full SuperLocalMemory demo: AI agent memory shared by Claude Code, Codex, ChatGPT and Grok Bot](https://img.youtube.com/vi/9Y0wAT07KTc/maxresdefault.jpg)](https://www.youtube.com/watch?v=9Y0wAT07KTc)
-
-*The full eight-minute demo: one memory shared by your coding agents and bots, every dashboard tab. Chapters let you jump to any part.*
-
 ## Overview
 
 **Answer Check** is the first item and carries a "new" tag. It shows which answer check is running (on this Mac, online with Jev, or off), a "Try it" box, how often recall said it had nothing that answers the question, how long checks took against the 3-second limit, and a list of recent checks. Setup and consent for the online option live here and in Settings. Explained in [Answer Check](Answer-Check).
